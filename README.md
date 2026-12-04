@@ -108,16 +108,35 @@ SQL analysis exploring how study habits, attendance, sleep, and other factors re
 
 ---
 
+## R statistical computing & analytical practice
+
+My R work covers the statistical computing and data science workflow, from data structures and data preparation through statistical inference, simulation, estimation, predictive modelling, and reporting.
+
+| Area | Techniques and work completed |
+|---|---|
+| R programming | Vectors, matrices, arrays, factors, data frames, lists, custom functions, conditional statements, loops, and apply-family functions |
+| Data preparation | Importing CSV data, inspecting data structures, identifying missingness, handling missing values, selecting and transforming variables, reshaping data with tidyr, grouping and summarising with dplyr |
+| Exploratory analysis & visualization | Descriptive statistics, bar and pie charts, histograms, density plots, boxplots, scatterplots, lollipop charts, distribution overlays, correlation visuals, and geographic maps |
+| Statistical foundations | Sampling distributions, Central Limit Theorem, order statistics, probability distributions, and simulation |
+| Statistical inference | One- and two-sample t-tests, Wilcoxon tests, ANOVA, Tukey post-hoc comparisons, Kruskal–Wallis, Conover, chi-square tests, and confidence intervals |
+| Resampling | Bootstrap estimation and confidence intervals for means, proportions, and differences in means; bootstrap-based hypothesis testing |
+| Statistical estimation | Method of Moments, Maximum Likelihood Estimation, custom likelihood functions, numerical optimization with `optim()`, estimator bias, MSE, and sampling-based comparisons |
+| Simulation & numerical methods | Inverse-transform sampling, accept-reject sampling for continuous and discrete distributions, Monte Carlo integration, and double-integral estimation |
+| Regression & predictive modelling | Linear, logistic, and Poisson regression; decision trees, random forest, and k-nearest neighbours; train/test splits, recipes, workflows, predictions, and model evaluation |
+| Model diagnostics & reporting | Residual plots, Q-Q plots, VIF, stepwise AIC selection, confusion matrices, accuracy, sensitivity, specificity, F-measure, RMSE, MAE, R-squared, MAPE, and publication-ready tables |
+
+**R packages used in this work include:** `tidyverse`, `dplyr`, `tidyr`, `ggplot2`, `MASS`, `tidymodels`, `gtsummary`, `report`, `car`, `fitdistrplus`, `actuar`, `rpart`, `rpart.plot`, `ranger`, `kknn`, `infer`, `sf`, and `rnaturalearth`.
+
 ## Tools & technologies
 
 | Area | Tools and methods |
 |---|---|
 | Programming | Python, R, SQL |
-| Data analysis | Pandas, NumPy, Excel, exploratory data analysis |
-| Statistical methods | Regression, hypothesis testing, ANOVA, time series |
-| Machine learning | Scikit-learn, classification, cross-validation, model evaluation |
-| Visualization | Tableau, Power BI, Matplotlib |
-| Environment | Jupyter Notebook, Google Colab, Git, GitHub |
+| Data analysis | Pandas, NumPy, Excel, data cleaning, exploratory data analysis |
+| Statistics | Statistical inference, estimation, resampling, simulation, regression, ANOVA, time series |
+| Machine learning | Classification, decision trees, random forests, k-nearest neighbours, cross-validation, model evaluation |
+| Visualization | ggplot2, Matplotlib, Tableau, Power BI |
+| Environment | Jupyter Notebook, Google Colab, RStudio, Git, GitHub |
 
 ---
 
