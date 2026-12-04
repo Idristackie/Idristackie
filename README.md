@@ -45,11 +45,21 @@ I enjoy working across the data lifecycle: preparing and exploring data, applyin
 
 ### ❤️ Heart Disease Prediction
 
-Comparing logistic regression, decision tree, and random forest models on the Cleveland heart disease dataset. Includes repeated stratified cross-validation and held-out model evaluation.
+An end-to-end comparative analysis of **Logistic Regression, Decision Tree, and Random Forest** using the 303-record Cleveland heart disease dataset and 13 clinical predictors.
 
-**R · Statistical Modeling · Machine Learning**
+**What I did**
+- Audited the data for missing values and duplicate records; produced patient summaries and exploratory visualizations (histograms, density plots, boxplots, and categorical comparisons).
+- Tested associations using Welch's t-test, Mann–Whitney U, Pearson's chi-square, and Fisher's exact test; examined correlations among continuous predictors.
+- Built a stratified 80:20 train/test split and performed **5 repetitions of stratified 10-fold cross-validation** using shared folds across all three models (150 model fits).
+- Applied model-appropriate preprocessing: standardized continuous variables and reference-category encoding for Logistic Regression; full category indicators and unscaled measurements for tree models.
+- Tuned the Decision Tree configuration (Gini splitting, complexity parameter 0.01, minimum split size 20, maximum depth 5) and trained a **500-tree Random Forest**.
+- Evaluated accuracy, precision, recall, specificity, F1-score, and ROC-AUC; plotted ROC curves and calculated DeLong 95% AUC confidence intervals.
+- Investigated Logistic Regression odds ratios, multicollinearity (VIF), influential observations (Cook's distance), convergence, and possible nonlinear relationships using spline diagnostics.
+- Interpreted Decision Tree rules and variable importance, and compared Random Forest impurity and permutation importance.
 
-[View project →](https://github.com/Idristackie/heart-disease-prediction)
+**R · Tidyverse · ggplot2 · rpart · randomForest · pROC · Statistical Inference · Model Validation**
+
+[View project and analysis →](https://github.com/Idristackie/heart-disease-prediction)
 
 </td>
 <td width="50%" valign="top">
