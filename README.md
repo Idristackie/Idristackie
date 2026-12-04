@@ -142,20 +142,9 @@ My R work covers the statistical computing and data science workflow, from data 
 
 ## Certifications
 
-- Google Advanced Data Analytics Professional Certificate
-- Google Data Analytics Professional Certificate
-- DataCamp Associate Data Analyst
-
----
-
-## GitHub activity
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Idristackie&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Idristackie&layout=compact&theme=tokyonight&hide_border=true" />
-
-</div>
+- **Google Advanced Data Analytics Professional Certificate** — Google, Coursera · **2026** ([Program source](https://www.coursera.org/professional-certificates/google-advanced-data-analytics))
+- **Google Data Analytics Professional Certificate** — Google, Coursera · **November 2025** ([Program source](https://www.coursera.org/professional-certificates/google-data-analytics))
+- **Associate Data Analyst Certification** — DataCamp · **2025** ([Certification source](https://www.datacamp.com/certification))
 
 ---
 
