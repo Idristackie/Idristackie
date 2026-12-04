@@ -10,6 +10,7 @@
 
 <a href="https://github.com/Idristackie?tab=repositories"><img src="https://img.shields.io/badge/Explore%20My%20Projects-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 <a href="https://public.tableau.com/app/profile/idris.tackie"><img src="https://img.shields.io/badge/View%20My%20Dashboards-E97627?style=for-the-badge&logo=tableau&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/idristackie/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
 <br/><br/>
 
@@ -154,6 +155,6 @@ My R work covers the statistical computing and data science workflow, from data 
 
 **Open to opportunities in Data Analytics, Business Intelligence, Data Science, and Machine Learning.**
 
-[GitHub](https://github.com/Idristackie) · [Tableau Public](https://public.tableau.com/app/profile/idris.tackie)
+[GitHub](https://github.com/Idristackie) · [LinkedIn](https://www.linkedin.com/in/idristackie/) · [Tableau Public](https://public.tableau.com/app/profile/idris.tackie)
 
 </div>
